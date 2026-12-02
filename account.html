@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Llogaria ime — KitFlow</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dashboard-page customer-page">
+  <header class="dashboard-header"><div class="dashboard-shell"><a class="brand" href="index.html"><span class="brand-mark"><i></i></span><span>KitFlow</span></a><nav><a class="active" href="account.html">Përmbledhje</a><a href="#orders">Porositë</a><a href="#downloads">Shkarkimet</a><a href="admin.html">Admin</a></nav><button class="dashboard-logout" type="button">Dil</button></div></header>
+  <main class="dashboard-shell dashboard-main">
+    <aside class="dashboard-side"><div class="dashboard-avatar">DA</div><strong class="customer-name">Klienti</strong><span class="customer-email">demo@kitflow.al</span><a href="#profile">Cilësimet</a><a href="#security">Siguria</a></aside>
+    <section class="dashboard-content">
+      <div class="dashboard-heading"><div><span class="section-index">LLLOGARIA PERSONALE</span><h1>Përmbledhja</h1></div><a class="button button-primary" href="index.html#collections">Blej produkte</a></div>
+      <div class="stats-grid"><article><span>Porosi</span><strong id="customer-order-count">0</strong></article><article><span>Shkarkime</span><strong>0</strong></article><article><span>Kreditë</span><strong>€0</strong></article></div>
+      <section class="dashboard-panel" id="orders"><div class="panel-heading"><h2>Porositë e fundit</h2><span class="status-badge">Ruajtur lokalisht</span></div><div id="customer-orders"></div></section>
+      <section class="dashboard-panel" id="downloads"><div class="panel-heading"><h2>Shkarkimet</h2></div><div class="empty-state"><strong>Nuk ka ende shkarkime të konfirmuara</strong><p>Pas konfirmimit të pagesës, produktet do të shfaqen këtu me leje të kufizuar kohore.</p></div></section>
+      <section class="dashboard-panel" id="profile"><div class="panel-heading"><h2>Profili</h2></div><form class="profile-form"><input name="name" placeholder="Emri"><input name="email" type="email" placeholder="Emaili"><button type="submit" class="button button-primary">Ruaj ndryshimet</button></form></section>
+    </section>
+  </main>
+  <script src="dashboard.js"></script>
+</body>
+</html>

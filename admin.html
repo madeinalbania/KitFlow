@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin — KitFlow</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dashboard-page admin-page">
+  <header class="dashboard-header"><div class="dashboard-shell"><a class="brand" href="index.html"><span class="brand-mark"><i></i></span><span>KitFlow</span></a><nav><a class="active" href="admin.html">Përmbledhje</a><a href="#orders">Porositë</a><a href="#products">Produktet</a><a href="#customers">Klientët</a></nav><button class="dashboard-logout" type="button">Dil</button></div></header>
+  <main class="dashboard-shell dashboard-main">
+    <aside class="dashboard-side"><div class="dashboard-avatar admin-avatar">AD</div><strong>Administrator</strong><span>Demo shell</span><a href="#settings">Cilësimet</a><a href="#activity">Historiku</a></aside>
+    <section class="dashboard-content">
+      <div class="demo-warning">Kjo është ndërfaqe demonstrimi. Veprimet admin kërkojnë autentikim, role dhe Supabase RLS.</div>
+      <div class="dashboard-heading"><div><span class="section-index">MENAXHIMI I DYQANIT</span><h1>Përmbledhja</h1></div><button type="button" class="button button-primary admin-new-product">Produkt i ri</button></div>
+      <div class="stats-grid"><article><span>Të ardhurat</span><strong>€0</strong></article><article><span>Porosi</span><strong id="admin-order-count">0</strong></article><article><span>Produkte</span><strong>4</strong></article><article><span>Klientë</span><strong>0</strong></article></div>
+      <section class="dashboard-panel" id="orders"><div class="panel-heading"><h2>Porositë</h2><span class="status-badge">Lokale</span></div><div class="admin-orders"><div class="empty-state"><strong>Nuk ka porosi të ruajtura në backend</strong><p>Porositë demo që ruhen lokalisht shfaqen në këtë shell pasi të krijohen.</p></div></div></section>
+      <section class="dashboard-panel" id="products"><div class="panel-heading"><h2>Produktet</h2></div><div class="admin-product-list"><article><span>Canva</span><div><strong>Social Media Kit për Kafe</strong><small>€19 · Publikuar</small></div></article><article><span>XLSX</span><div><strong>Planifikuesi i Përmbajtjes</strong><small>€15 · Publikuar</small></div></article><article><span>Web</span><div><strong>Studio Portfolio Website</strong><small>€49 · Publikuar</small></div></article></div></section>
+      <section class="dashboard-panel" id="activity"><div class="panel-heading"><h2>Historiku i veprimeve</h2></div><div class="activity-list"><article><span>Info</span><p>Admin dashboard u hap si shell demonstrimi.</p></article></div></section>
+    </section>
+  </main>
+  <script src="dashboard.js"></script>
+</body>
+</html>
